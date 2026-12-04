@@ -10,7 +10,7 @@ Sus aplicaciones potenciales incluyen la gestión inteligente de edificios, la c
 
 No constituye un sistema de navegación autónoma ni de seguridad.
 
-## 2. Autora
+## 2. Elaborado por
 
 - Andrea Natalia Ruvalcaba Pellicer
 - Código: 224164453
