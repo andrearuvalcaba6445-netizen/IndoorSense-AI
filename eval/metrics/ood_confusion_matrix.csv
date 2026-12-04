@@ -1,0 +1,8 @@
+true_category,bathroom,bedroom,bookstore,children_room,classroom,computerroom,corridor,dentaloffice,dining_room,hospitalroom,jewelleryshop,kindergarden,kitchen,library,livingroom,locker_room,meeting_room,movietheater,museum,office,prisoncell,waitingroom
+bathroom,8,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0
+bedroom,0,5,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,2,1,0
+classroom,0,0,0,1,0,1,0,0,0,1,0,4,0,1,0,1,0,0,0,1,0,0
+dining_room,0,0,0,1,0,0,1,0,5,0,1,0,0,1,0,0,0,0,0,0,0,1
+kitchen,0,0,0,0,0,0,0,1,1,0,0,0,6,0,1,0,0,0,0,1,0,0
+livingroom,0,1,0,0,0,0,0,0,0,0,0,0,2,0,2,0,0,1,0,0,3,1
+office,0,1,1,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,1,4,0,0

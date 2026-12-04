@@ -1,0 +1,36 @@
+# Archivos del sistema
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credenciales
+.env
+.env.*
+secrets.json
+
+# Archivos de modelos
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Datos descargados
+data/raw/
+data/processed/
+.cache/
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Modelos finales necesarios para la reproducción
+!models/resnet18_final.onnx
+!models/resnet18_final.pth
+!models/class_weights.pt

@@ -22,3 +22,21 @@ El notebook identifica atención a mobiliario, objetos y distribución arquitect
 ![Ejemplos](figuras/errores_test.png)
 
 Las hipótesis requieren validación adicional; no se atribuye causalidad a Grad-CAM. Se observaron errores con confianza elevada. Propuestas: revisar regiones de atención, evaluar oclusiones y calibrar probabilidades.
+
+
+## Análisis individual de errores
+
+| Categoría real | Predicción | Confianza | Posible causa |
+|---|---|---:|---|
+| livingroom | dining_room | 77.2% | Mobiliario compartido |
+| bedroom | livingroom | 93.6% | Decoración y muebles similares |
+| auditorium | movietheater | 96.6% | Distribución de asientos |
+| subway | airport_inside | 59.5% | Similitud arquitectónica |
+| grocerystore | deli | 45.7% | Exhibición de alimentos |
+
+Los errores se agrupan en similitud semántica,
+similitud estructural y ambigüedad visual.
+
+La confianza elevada en algunas predicciones incorrectas
+evidencia que la confianza del modelo no garantiza
+la exactitud de la clasificación.

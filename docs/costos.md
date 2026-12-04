@@ -15,3 +15,18 @@ Benchmark CPU x86_64, 20 calentamientos y 100 ejecuciones de una imagen: PyTorch
 
 ## Costos monetarios
 No se registraron tarifas, consumo energético ni facturación. No se puede afirmar costo cero. Estimación reproducible: costo de cómputo = horas facturadas × tarifa vigente; añadir almacenamiento y transferencia cuando correspondan. La inferencia local evita un servidor dedicado en este prototipo, pero consume recursos del dispositivo y requiere descarga inicial de dependencias. No se cuantificó energía ni huella de carbono.
+
+
+## Rendimiento en dispositivo local
+
+MacBook Air M4, 24 GB de memoria unificada.
+ONNX Runtime con CPUExecutionProvider.
+
+| Escena | Confianza | FPS mostrados | Latencia |
+|---|---:|---:|---:|
+| Sala | 83.9% | 22.3 | 13.3 ms |
+| Cocina | 82.1% | 65.9 | 11.4 ms |
+| Baño | 96.9% | 25.5 | 12.9 ms |
+
+Mediciones puntuales, no promedios sostenidos.
+Los FPS mostrados no incluyen todo el costo de visualización.
